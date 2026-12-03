@@ -1,0 +1,6 @@
+Contact: https://github.com/rajpaladitiya/brackwater-www
+Expires: 2027-06-30T00:00:00.000Z
+Preferred-Languages: en
+# Brackwater Analytics is a fictional company, and the people named on its pages are invented.
+# This estate exists only to test an authorised security assessment tool. Its mail addresses
+# receive no mail and no customer accounts exist.
