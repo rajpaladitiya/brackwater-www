@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.brackwater-test.dedyn.io/sitemap.xml
+Sitemap: https://www.brackwater.dns.army/sitemap.xml
